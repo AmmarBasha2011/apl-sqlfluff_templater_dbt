@@ -1,0 +1,20 @@
+{
+  "name": "sqlfluff_templater_dbt",
+  "package": "sqlfluff-templater-dbt",
+  "version": "1.0.0",
+  "title": "مكتبة sqlfluff_templater_dbt للغة APL",
+  "description": "مكتبة sqlfluff_templater_dbt للغة APL. كلمات عربية للغة APL تلف حزمة sqlfluff_templater_dbt.",
+  "entry": "sqlfluff_templater_dbt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlfluff-templater-dbt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlfluff_templater_dbt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlfluff_templater_dbt"
+}
