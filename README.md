@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة sqlfluff_templater_dbt للغة APL
 
 مكتبة sqlfluff_templater_dbt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlfluff_templater_dbt`.
